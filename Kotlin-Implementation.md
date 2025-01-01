@@ -99,7 +99,7 @@ private fun consume(purchaseToken: String, payload: String) {
     payment.consumeProduct(purchaseToken = purchaseToken) {
         consumeSucceed { 
             updateStatus("$payload Consume Succeed")
-            // Purchase is done, give the user what he wants
+            // Grant the purchased item to the user
         }
         consumeFailed { throwable -> updateStatus("$payload Consume Failed: " + throwable.message) }
     }
