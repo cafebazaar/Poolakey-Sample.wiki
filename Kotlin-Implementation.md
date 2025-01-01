@@ -8,9 +8,9 @@ dependencies {
 You also need to add jitpack as a maven repository to your project:
 ```gradle
 repositories {
-        google()
-        jcenter()
-        maven { url 'https://jitpack.io' }
+    google()
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
 }
 ```
 
